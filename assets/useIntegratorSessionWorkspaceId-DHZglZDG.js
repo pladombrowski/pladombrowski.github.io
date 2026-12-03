@@ -1,1 +1,0 @@
-import{u as s}from"./integrator.store-x5McbQfZ.js";import{a as e}from"./index-DY0w9osM.js";import{i as t}from"./communications-workspace-scope-BL_328SU.js";import{D as a}from"./vue-BvUiHk-a.js";function u(){const o=s(),r=e();return a(()=>o.sessionWorkspaceId?.trim()||t(r.sessionWorkspaceId)||null)}export{u};

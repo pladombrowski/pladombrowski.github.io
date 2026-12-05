@@ -1,0 +1,1 @@
+function o(n){if(!n)return"unknown";const e=(n.status??"").trim().toLowerCase();return e==="never_logged_in"||n.hasEverLoggedIn===!1?"never":e==="online"||n.online===!0?"online":e==="offline"?"offline":n.online?"online":"offline"}export{o as m};

@@ -1,0 +1,1 @@
+function r(){return{name:"manager-area-list"}}function n(e,a){return{name:"manager-area-detail",params:{areaId:e},query:a&&a!=="geral"?{tab:a}:{}}}function t(){return{name:"manager-area-create"}}export{n as a,t as b,r as m};

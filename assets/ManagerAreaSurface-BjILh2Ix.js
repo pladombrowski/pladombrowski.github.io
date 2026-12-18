@@ -1,0 +1,1 @@
+import{O as a,j as r,c as o,d as s}from"./vue-7BqTb-7j.js";import{_ as t}from"./index-Hvcoe2dV.js";const c={class:"manager-area-surface"},n=a({__name:"ManagerAreaSurface",setup(_){return(e,d)=>(s(),r("div",c,[o(e.$slots,"default",{},void 0,!0)]))}}),m=t(n,[["__scopeId","data-v-5d2dcf5b"]]);export{m as M};

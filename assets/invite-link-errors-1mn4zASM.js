@@ -1,0 +1,1 @@
+function t(e){const i=(e instanceof Error?e.message:String(e??"")).trim().toUpperCase();return i.includes("ACTIVE_LINK_WITHOUT_SELECTABLE_UNIT")?"invitationLinks.privateUnitNoneActive":i.includes("PRIVATE_UNIT_NOT_SELECTABLE")?"inviteAcceptV2.errors.unitNotSelectable":null}export{t as i};

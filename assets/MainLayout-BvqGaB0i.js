@@ -1,1 +1,0 @@
-/* empty css             */import{O as o,j as t,y as n,v as r,d as s}from"./vue-CeGmCr2w.js";import"./vendor-XYV-DnR7.js";const a={class:"main-shell"},u=o({__name:"MainLayout",setup(c){return(_,i)=>{const e=r("router-view");return s(),t("div",a,[n(e)])}}});export{u as default};

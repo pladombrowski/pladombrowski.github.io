@@ -8,7 +8,8 @@
       "namespace": "android_app",
       "package_name": "com.hailaspace.app",
       "sha256_cert_fingerprints": [
-        "36:7B:D9:FB:0F:91:D0:B5:B3:E4:EB:5D:DE:DB:BB:3C:96:22:5D:24:37:DE:6E:04:0B:61:AA:4F:6A:10:0F:8E"
+        "36:7B:D9:FB:0F:91:D0:B5:B3:E4:EB:5D:DE:DB:BB:3C:96:22:5D:24:37:DE:6E:04:0B:61:AA:4F:6A:10:0F:8E",
+        "BA:A9:8D:C1:F3:AB:5A:6A:37:0A:BC:08:31:EC:20:0E:8E:A4:5B:1A:6C:C5:9F:5B:57:4C:49:F2:BB:2F:ED:2A"
       ]
     }
   }
